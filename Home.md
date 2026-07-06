@@ -2,6 +2,8 @@
 
 Deployment utilities, database schema managers, updaters, and system administration scripts for developer tools.
 
+* **Target Frameworks:** `net8.0-windows`, `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.GitHub](https://github.com/ZiolkowskiJakub/DiGi.GitHub/wiki)
