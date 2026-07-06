@@ -1,5 +1,3 @@
-# DiGi.Maintenance Wiki
-
 Deployment utilities, database schema managers, updaters, and system administration scripts for developer tools.
 
 * **Target Frameworks:** `net8.0-windows`, `netstandard2.0`
